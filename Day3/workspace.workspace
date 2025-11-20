@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_workspace_file>
+	<Workspace title="Workspace">
+		<Project filename="Task Day3/Task Day3.cbp" />
+		<Project filename="SortTask Day3/SortTask Day3.cbp" />
+		<Project filename="SearchTask Day3/SearchTask Day3.cbp" />
+		<Project filename="AvgTask/AvgTask.cbp" />
+		<Project filename="multiply task 6/multiply task 6.cbp" />
+		<Project filename="Multiply task 7/Multiply task 7.cbp" />
+		<Project filename="Reverse char array/Reverse char array.cbp" />
+	</Workspace>
+</CodeBlocks_workspace_file>

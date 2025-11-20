@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1762177132 source:d:\iti\4-c++&oop\day1\task2_day2\main.cpp
+	<iostream>
+	<stdlib.h>
+	<windows.h>
+
